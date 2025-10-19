@@ -233,3 +233,6 @@ BibTeX:
 **Contact**: [hello@scuffedepoch.com]  
 **Website**: [https://www.scuffedepoch.com](https://www.scuffedepoch.com)
 
+### Donate:
+
+[![Ko-Fi](https://cdn.ko-fi.com/cdn/kofi3.png?v=3)](https://ko-fi.com/driftjohnson)
