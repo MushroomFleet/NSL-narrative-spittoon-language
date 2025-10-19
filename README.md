@@ -212,25 +212,24 @@ NSL is released under the MIT License. See [LICENSE](LICENSE) for details.
 If you use NSL in your research, tools, or publications, please cite:
 
 ```
-[AUTHOR TO COMPLETE]
-
 Citation format:
 Author Name(s). (2025). Narrative Spittoon Language (NSL) 1.1: 
 A Unified XML Standard for AI-Augmented Narrative Generation. 
-GitHub repository: https://github.com/username/nsl-standard
+GitHub repository: https://github.com/MushroomFleet/NSL-narrative-spittoon-language
 
 BibTeX:
-@software{nsl2025,
-  author = {[Author Name]},
+@software{nsl_narrative_spittoon_language,
+  author = {[Drift Johnson]},
   title = {Narrative Spittoon Language (NSL) 1.1},
   year = {2025},
-  url = {https://github.com/username/nsl-standard},
+  url = {https://github.com/MushroomFleet/NSL-narrative-spittoon-language},
   version = {1.1}
 }
 ```
 
 ---
 
-**Maintained by**: [Your Name/Organization]  
-**Contact**: [contact@example.com]  
-**Website**: [https://narrativespittoon.dev](https://narrativespittoon.dev)
+**Maintained by**: [Drift Johnson/ScuffedEpoch]  
+**Contact**: [hello@scuffedepoch.com]  
+**Website**: [https://www.scuffedepoch.com](https://www.scuffedepoch.com)
+
